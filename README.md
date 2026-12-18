@@ -1,0 +1,2 @@
+# Cuenta-Google-
+Quitar cuenta 
